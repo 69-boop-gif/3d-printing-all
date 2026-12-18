@@ -1391,3 +1391,7 @@
     </script>
 </body>
 </html>
+
+## Liebes-App (Unsere Zeit)
+- **Android-APK/** - Android-App mit Widget. Build: Actions -> "Android APK bauen" -> Artifact "Unsere-Zeit-APK".
+- **iOS/** - iOS-App mit Widget (unsigniert). Build: Actions -> "iOS IPA bauen" -> Artifact "Unsere-Zeit-IPA".
